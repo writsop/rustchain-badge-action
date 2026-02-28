@@ -1,0 +1,33 @@
+name: 'RustChain Mining Status Badge'
+description: 'Generate a live RustChain mining status badge for your README'
+author: 'writsop'
+branding:
+  icon: 'activity'
+  color: 'orange'
+
+inputs:
+  wallet:
+    description: 'Your RustChain wallet address or name'
+    required: true
+  api-endpoint:
+    description: 'RustChain API endpoint'
+    required: false
+    default: 'https://50.28.86.131/api'
+  badge-path:
+    description: 'Path to save the badge JSON'
+    required: false
+    default: 'rustchain-badge.json'
+
+outputs:
+  badge-url:
+    description: 'URL to the shields.io badge'
+  balance:
+    description: 'Current wallet balance'
+  epoch:
+    description: 'Current mining epoch'
+  status:
+    description: 'Mining status'
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'

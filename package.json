@@ -1,0 +1,25 @@
+{
+  "name": "rustchain-badge-action",
+  "version": "1.0.0",
+  "description": "GitHub Action for RustChain mining status badges",
+  "main": "index.js",
+  "scripts": {
+    "build": "ncc build index.js -o dist",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/writsop/rustchain-badge-action.git"
+  },
+  "keywords": ["rustchain", "mining", "badge", "github-action"],
+  "author": "writsop",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.1",
+    "@actions/github": "^6.0.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.1"
+  }
+}
